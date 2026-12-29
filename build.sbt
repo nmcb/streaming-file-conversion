@@ -10,7 +10,7 @@ lazy val dependencies = Seq(
   libraryDependencies ++= Seq(
     // main
     "org.typelevel" %% "cats-core"   % "2.13.0",
-    "org.typelevel" %% "cats-effect" % "3.7.1",
+    "org.typelevel" %% "cats-effect" % "3.7.2",
     "co.fs2"        %% "fs2-core"    % "3.16.0",
     "co.fs2"        %% "fs2-io"      % "3.16.0",
     // test
